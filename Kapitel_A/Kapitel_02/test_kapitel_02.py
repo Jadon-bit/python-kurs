@@ -56,3 +56,5 @@ alter = 7.123
 print(type(x))
 
 print(f"was geht yallah ich bin {x} jahre alt und ich bin {x} Jahre alt")
+
+
