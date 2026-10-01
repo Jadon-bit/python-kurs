@@ -58,3 +58,31 @@ print(str(m) + " = " + str(v) + " + " + str(n))
 
 print(18 % 4, 21 % 3, 10 % 6, 0 % 12)
 
+# Nachprüfen der tabelle.
+
+a: int = 10
+b: int = 3
+c: int = 13
+
+print(f"a = {a} und b = {b}")
+print(f"c = {a+b}")
+print(f"c = {c+2}")
+
+c: int = 15
+
+print(f"c = {c*b}")
+print(f"a = {2*b}")
+
+a: int = 6
+c: int = 3
+
+print(f"b = {c}")
+print(f"c = {a + b / c}")
+
+c: int = 7
+
+print(f"c = {b % a}")
+
+c: int = 3
+
+print(f"b = {c ** c}")
