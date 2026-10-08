@@ -33,3 +33,4 @@ print(y % x)
 
 #5
 print(y ** 2 / (x ** 0 - 1))
+# Weil python nicht mit 0 dividieren kann.
