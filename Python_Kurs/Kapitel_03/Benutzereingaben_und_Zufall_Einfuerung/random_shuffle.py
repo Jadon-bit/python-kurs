@@ -20,6 +20,4 @@ if __name__ == "__main__":
 
 # 1. random.shuffle shuffled die angegeben Liste durch und gibt sie im terminal wieder
 
-# 2. 
-
-print(type(random))
+# 2. Es ist ein String
