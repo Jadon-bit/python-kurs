@@ -30,9 +30,9 @@ def Shuffle_Liste() -> None:
         Elemente aus Listen Zufällig shuffeln mit random.shuffle()
         """
         for _ in range(1):
-            Zahlen_Liste: list[str] = ["3", "6", "8", "9", "7"]
-            Shuffle_Element: str = random.shuffle(Zahlen_Liste)
-            print(f"{Shuffle_Element} ")
+            Zahlen_Liste: list[int] = [3, 6, 8, 9, 7]
+            random.shuffle(Zahlen_Liste)
+            print(f"{Zahlen_Liste} ")
 
 if __name__ == "__main__":
     Randint_Zahl()
