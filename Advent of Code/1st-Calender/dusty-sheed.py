@@ -2,4 +2,3 @@ Liste: list[int] = [667, 135, 776, 583, 102, 557, 834, 177, 199, 320, 859, 722, 
 list.sort(Liste)    
 print(Liste)
     
-    

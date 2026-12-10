@@ -32,7 +32,7 @@ def Shuffle_Liste() -> None:
         for _ in range(1):
             Zahlen_Liste: list[str] = ["3", "6", "8", "9", "7"]
             Shuffle_Element: str = random.shuffle(Zahlen_Liste)
-            print(f"Du hast eine {Shuffle_Element} gewürfelt.")
+            print(f"{Shuffle_Element} ")
 
 if __name__ == "__main__":
     Randint_Zahl()
